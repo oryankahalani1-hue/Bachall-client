@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "bachall_editor",
+  "version": "${version}",
+  "name": "Bachall Client",
+  "description": "Bachall Client: a client-side mod menu with a module grid, per-module settings, profiles and a drag-and-drop HUD editor.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.bachall.editor.BachallEditorMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
